@@ -15,9 +15,6 @@ diagnose_standardization.R
 # manually label pose name
 manual_label.py
 
-# data4SVMtraining.csv
-PCA-hclust.R 
-
 # train SVM
 train_SVM.R
 ##################

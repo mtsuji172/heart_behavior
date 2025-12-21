@@ -17,11 +17,6 @@ source('./params.R')
 # read data 
 ##############################
 
-# If train to detect hierarchical clusters...
-train_data = fread(paste0(path2svmmodel, 'data4SVMtraining.csv')) %>% select(-c('t','fly'))
-
-
-# if train to detect manual labels...
 file.set = list.files(path2label)
 train_data = 
     lapply(1:length(file.set), function(f){

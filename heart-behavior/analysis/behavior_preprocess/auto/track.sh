@@ -40,6 +40,3 @@ python h52csv.py "$root"h5/
 
 # standardize the fly, calculate speed of each node, then predict pose using SVM
 Rscript standardize-speed-SVM.R "$root"
-
-# track ball's yaw
-python balltrack.py -d "$root"

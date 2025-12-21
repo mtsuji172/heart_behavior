@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # coding: utf-8
 
-# USAGE: python 1_caiman.py full/path/to/raw.tiff
+# USAGE: python caiman.py full/path/to/raw.tiff
 
 # ## Imports and general setup
 
@@ -172,8 +172,6 @@ cluster.terminate()
 # Motion correction compared to original movie
 m_orig = cm.load(fnames)
 m_rig = cm.load(mc.mmap_file)
-#m_orig.fr = fr
-#m_rig.fr = fr
 ds_ratio = 0.2
 moviehandle = cm.concatenate([m_orig.resize(1, 1, ds_ratio) - mc.min_mov * mc.nonneg_movie,
                               m_rig.resize(1, 1, ds_ratio)], axis=2)
@@ -228,14 +226,6 @@ print(f'Patch width: {cnmf_patch_width} , Stride: {cnmf_patch_stride}, Overlap: 
 # ### Run CNMF
 cnmf_model.fit(images)
 cnmf_refit = cnmf_model.refit(images, dview=cluster)
-
-#cnmf_refit.estimates.plot_contours_nb(img=correlation_image);
-
-#cnmf_refit.estimates.evaluate_components(images, cnmf_refit.params, dview=cluster);
-#print(f"Num accepted/rejected: {len(cnmf_refit.estimates.idx_components)}, {len(cnmf_refit.estimates.idx_components_bad)}")
-
-#cnmf_refit.estimates.plot_contours_nb(img=correlation_image, 
-#                                      idx=cnmf_refit.estimates.idx_components);
 
 save_path =  fnames.replace(".tif","_pipeline_results.hdf5")
 cnmf_refit.estimates.Cn = correlation_image # squirrel away correlation image with cnmf object
