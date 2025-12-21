@@ -1,0 +1,9 @@
+"","groom-abs","groom-forelegs","groom-head","groom-others","groom-thorax","stop","stuck","walk"
+"groom-abs",222,0,0,4,0,13,0,7
+"groom-forelegs",0,357,1,0,0,7,0,7
+"groom-head",0,24,276,0,0,16,0,72
+"groom-others",4,0,0,269,0,9,0,14
+"groom-thorax",0,0,0,0,252,0,0,29
+"stop",3,15,5,9,0,1658,0,596
+"stuck",1,1,1,2,0,5,886,140
+"walk",2,8,4,7,5,132,3,6019

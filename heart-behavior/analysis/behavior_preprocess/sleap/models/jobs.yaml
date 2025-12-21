@@ -1,0 +1,19 @@
+inference:
+- data_path: DATE20220924_GENOTYPECS_ID0.AVI
+  models:
+  - models/220925_231129.single_instance
+  only_suggested_frames: false
+  output_path: DATE20220924_GENOTYPECS_ID0.AVI.predictions.slp
+  tracking: {}
+  type: video
+- data_path: DATE20220924_GENOTYPECS_ID1.AVI
+  models:
+  - models/220925_231129.single_instance
+  only_suggested_frames: false
+  output_path: DATE20220924_GENOTYPECS_ID1.AVI.predictions.slp
+  tracking: {}
+  type: video
+training:
+- cfg: single_instance.json
+  run_path: models/220925_231129.single_instance
+  train_labels: labels.v016.slp

@@ -1,0 +1,5 @@
+inference: []
+training:
+- cfg: single_instance.json
+  run_path: models/221127_013813.single_instance
+  train_labels: labels_slim.slp

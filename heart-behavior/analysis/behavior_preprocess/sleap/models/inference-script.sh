@@ -1,0 +1,3 @@
+#!/bin/bash
+sleap-track /media/masato/Heart/file/beat-behavior_track/data/behavior/DATE20220924_GENOTYPECS_ID0.AVI --frames 3590,18568,15121,3859,22303,13984,7470,17981,9792,19267,19145,17353,23374,9426,1618,20312,18908,16606,2810,16891 -m models/220925_231129.single_instance -o DATE20220924_GENOTYPECS_ID0.AVI.predictions.slp --verbosity json --no-empty-frames
+sleap-track /media/masato/Heart/file/beat-behavior_track/data/behavior/DATE20220924_GENOTYPECS_ID1.AVI --frames 10887,17047,23710,5411,1066,22065,10418,16948,19258,9021,8128,3393,3265,2634,20309,16854,12504,15338,16244,3831 -m models/220925_231129.single_instance -o DATE20220924_GENOTYPECS_ID1.AVI.predictions.slp --verbosity json --no-empty-frames
