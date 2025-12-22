@@ -31,7 +31,7 @@ batchcalc = function(mypath){
         # read manual annotation 
         annotation = fread(paste0(mydir,'/annotation.csv'), header=T)
 
-        # omit "bad" cells
+        # omit "bad" cells (non-cell noise or neurites that were mistakenly recognized as cells by caiman program)
         bad_cells = subset(annotation, annotation == "bad")$cell
         mydata = mydata[,colnames(mydata) %ni% bad_cells]
 
